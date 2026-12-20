@@ -1,0 +1,5 @@
+[
+  {"id":"3409439","name":"Pune University","source":"OpenAQ · MPCB","lat":18.547056,"lon":73.826908,"at":"2026-12-15T00:30:00.000Z","pm25":39.46,"pm10":121.24},
+  {"id":"11613","name":"Shivajinagar","source":"OpenAQ · IITM","lat":18.530085,"lon":73.849598,"at":"2026-12-15T00:30:00.000Z","pm25":74.72,"pm10":128.03},
+  {"id":"60658","name":"Hadapsar","source":"OpenAQ · IITM","lat":18.501793,"lon":73.927532,"at":"2026-12-15T00:30:00.000Z","pm25":77.2,"pm10":139.9}
+]

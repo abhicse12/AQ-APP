@@ -1,0 +1,98 @@
+{
+  "locations": {
+    "results": [
+      {
+        "id": 2178,
+        "name": "Del Norte",
+        "coordinates": {
+          "latitude": 35.1353,
+          "longitude": -106.584702
+        },
+        "sensors": [
+          {
+            "id": 3919,
+            "parameter": {
+              "name": "pm10",
+              "units": "µg/m³"
+            }
+          },
+          {
+            "id": 3920,
+            "parameter": {
+              "name": "pm25",
+              "units": "µg/m³"
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "latest": {
+    "results": [
+      {
+        "datetime": {
+          "utc": "2024-09-25T22:00:00Z"
+        },
+        "value": 0.0023,
+        "sensorsId": 3916,
+        "locationsId": 2178
+      },
+      {
+        "datetime": {
+          "utc": "2024-09-25T22:00:00Z"
+        },
+        "value": 0.0005,
+        "sensorsId": 3918,
+        "locationsId": 2178
+      },
+      {
+        "datetime": {
+          "utc": "2024-09-25T22:00:00Z"
+        },
+        "value": 4.4,
+        "sensorsId": 3920,
+        "locationsId": 2178
+      },
+      {
+        "datetime": {
+          "utc": "2024-09-25T22:00:00Z"
+        },
+        "value": 0.067,
+        "sensorsId": 3917,
+        "locationsId": 2178
+      },
+      {
+        "datetime": {
+          "utc": "2024-09-25T22:00:00Z"
+        },
+        "value": 29,
+        "sensorsId": 3919,
+        "locationsId": 2178
+      },
+      {
+        "datetime": {
+          "utc": "2024-09-25T22:00:00Z"
+        },
+        "value": 0.2,
+        "sensorsId": 25227,
+        "locationsId": 2178
+      },
+      {
+        "datetime": {
+          "utc": "2024-09-25T22:00:00Z"
+        },
+        "value": 0.002,
+        "sensorsId": 4272103,
+        "locationsId": 2178
+      },
+      {
+        "datetime": {
+          "utc": "2024-09-25T22:00:00Z"
+        },
+        "value": 0,
+        "sensorsId": 4272226,
+        "locationsId": 2178
+      }
+    ]
+  }
+}

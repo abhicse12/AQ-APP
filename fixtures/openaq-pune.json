@@ -1,0 +1,122 @@
+{
+  "locations": {
+    "results": [
+      {
+        "id": 3409439,
+        "name": "Savitribai Phule Pune University, Pune - MPCB",
+        "coordinates": {
+          "latitude": 18.547056,
+          "longitude": 73.826908
+        },
+        "sensors": [
+          {
+            "id": 12238000,
+            "parameter": {
+              "name": "co",
+              "units": "µg/m³"
+            }
+          },
+          {
+            "id": 12238001,
+            "parameter": {
+              "name": "no",
+              "units": "µg/m³"
+            }
+          },
+          {
+            "id": 12238002,
+            "parameter": {
+              "name": "no2",
+              "units": "µg/m³"
+            }
+          },
+          {
+            "id": 14341459,
+            "parameter": {
+              "name": "nox",
+              "units": "ppb"
+            }
+          },
+          {
+            "id": 12238003,
+            "parameter": {
+              "name": "o3",
+              "units": "µg/m³"
+            }
+          },
+          {
+            "id": 12238004,
+            "parameter": {
+              "name": "pm10",
+              "units": "µg/m³"
+            }
+          },
+          {
+            "id": 12238005,
+            "parameter": {
+              "name": "pm25",
+              "units": "µg/m³"
+            }
+          },
+          {
+            "id": 12238006,
+            "parameter": {
+              "name": "relativehumidity",
+              "units": "%"
+            }
+          },
+          {
+            "id": 12238007,
+            "parameter": {
+              "name": "so2",
+              "units": "µg/m³"
+            }
+          },
+          {
+            "id": 12238008,
+            "parameter": {
+              "name": "temperature",
+              "units": "c"
+            }
+          },
+          {
+            "id": 14342238,
+            "parameter": {
+              "name": "wind_direction",
+              "units": "deg"
+            }
+          },
+          {
+            "id": 14342239,
+            "parameter": {
+              "name": "wind_speed",
+              "units": "m/s"
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "latest": {
+    "results": [
+      {
+        "datetime": {
+          "utc": "2026-12-19T17:15:00Z",
+          "local": "2026-12-19T22:45:00+05:30"
+        },
+        "value": 58.71,
+        "sensorsId": 12238005,
+        "locationsId": 3409439
+      },
+      {
+        "datetime": {
+          "utc": "2026-12-19T17:15:00Z",
+          "local": "2026-12-19T22:45:00+05:30"
+        },
+        "value": 193,
+        "sensorsId": 12238004,
+        "locationsId": 3409439
+      }
+    ]
+  }
+}
